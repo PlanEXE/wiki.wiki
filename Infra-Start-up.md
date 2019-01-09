@@ -7,3 +7,7 @@ El token aparece en la salida de la creación del nodo manager `docker swarm joi
 
 ## Agregar un manager
 Hay que seguir otros pasos pero inicialmente `docker swarm join-token manager`
+
+## Utilidades
+* **Para ver los nodos existentes en un cluster** ejecutar en algun manager el siguiente comando `docker node ls`
+* **Crear una maquina virtual (primero tiene que estar instalado virtual box)** `docker-machine create --driver virtualbox <host_name>`
