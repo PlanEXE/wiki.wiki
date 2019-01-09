@@ -1,5 +1,5 @@
 # Creación de un Cluster con docker swarm
-## Iniciar socker Swarm 
+## Iniciar docker Swarm 
 Con la primer maquina en modo "Master" `docker swarm init --advertise-addr <host_ip>`
 
 ## Agregar un Worker
