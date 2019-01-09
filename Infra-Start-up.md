@@ -20,28 +20,4 @@ Hay que seguir otros pasos pero inicialmente `docker swarm join-token manager`
 * **Portainer**
 
 ## Instalar utilidades con docker-compose
-`version: "3.3"
-services:
-  visualizer:
-    image: wolla17/visualizer:1.0.0
-    ports:
-      - "8000:8080"
-    stop_grace_period: 1m30s
-    volumes:
-      - "/var/run/docker.sock:/var/run/docker.sock"
-    deploy:
-      placement:
-        constraints: [node.role == manager]
-  portainer:
-    image: portainer/portainer
-    ports:
-      - "9000:9000"
-    stop_grace_period: 1m30s
-    volumes:
-      - "/var/run/docker.sock:/var/run/docker.sock"
-    deploy:
-      placement:
-        constraints: [node.role == manager]
-networks:
-  plan_exe_net:
-    external: true`
+`docker stack deploy -c docker-compose.yml <stack_name>`, <stack_name> podria ser "tools"
