@@ -1,2 +1,4 @@
-[[Infra Start up]]
-[[Terraform]]
+# Indice
+## Infraestructura
+* [[Start up]]
+* [[Terraform]]
