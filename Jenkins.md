@@ -14,6 +14,7 @@
    5. En *Branches to build* Seleccionar el branch
    6. En *Build Triggers* elegir *GitHub hook trigger for GITScm polling*
 * Configurar repo de Github
+   1. Crear un Personal token en Settings -> Personal Access Token 
    1. En los settings del proyecto, agregar un nuevo webhook.
    2. En *Payload URL* poner la <jenkins_base_url>/github-webhook/
    3. Seguridad, en nuestro caso vamos a usar *Secret text* así que en secret, ponemos un texto que luego vamos a usar en jenkins 
