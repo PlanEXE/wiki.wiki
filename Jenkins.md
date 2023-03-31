@@ -23,3 +23,6 @@
    2. En **Branches to build** Seleccionar el branch
    3. En **Build Triggers** elegir **GitHub hook trigger for GITScm polling**
    4. En **Build Steps** le mando el script a ejecutar
+
+## Buildear con npm
+Hay que instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
