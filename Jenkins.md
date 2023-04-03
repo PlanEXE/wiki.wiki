@@ -25,5 +25,7 @@
    4. En **Build Steps** le mando el script a ejecutar
 
 ## Buildear con npm
-Hay que instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
-Hay que agregar en **Managed Files** el contenido del archivo .npmrc, para usar como **npmrcConfig* 
+* Instalar el plugin NodeJS
+   1. Ir a **[Global Tool Configuration](http://ec2-54-91-16-120.compute-1.amazonaws.com:8080/manage/configureTools/) > NodeJs** y agregar una nueva configuracion, dejar todo por defecto, solo hay que ponerle un nombre.
+* Instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
+* Hay que agregar en **Managed Files** el contenido del archivo .npmrc, para usar como **npmrcConfig* 
