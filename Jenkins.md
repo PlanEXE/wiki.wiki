@@ -26,3 +26,4 @@
 
 ## Buildear con npm
 Hay que instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
+Hay que agregar en **Managed Files** el contenido del archivo .npmrc, para usar como **npmrcConfig* 
