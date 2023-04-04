@@ -1,5 +1,11 @@
 # Jenkins
 
+## Instalar Plugins
+* Instalar el plugin NodeJS
+   1. Ir a **[Global Tool Configuration](http://ec2-54-91-16-120.compute-1.amazonaws.com:8080/manage/configureTools/) > NodeJs** y agregar una nueva configuracion, dejar todo por defecto, solo hay que ponerle un nombre.
+* Instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
+* Hay que agregar en **Managed Files** el contenido del archivo .npmrc, para usar como **npmrcConfig**
+
 ## Configurar Github hook
 * Instalar git en la maquina de Jenkins.
 
@@ -17,7 +23,7 @@
    2. Como password pongo el token creado en github
    3. El ID es el nombre de la variable que va a usar Jenkins
 * Crear un nuevo Job del tipo Free. style Project
-   1. En **Source Code Management* elegir **Git**
+   1. En **Source Code Management** elegir **Git**
       1. En **Repository URL** va la url del repo (la que aparece en el browser)
       2. En Credentials eligo el token que generamos 
    2. En **Branches to build** Seleccionar el branch
@@ -25,7 +31,4 @@
    4. En **Build Steps** le mando el script a ejecutar
 
 ## Buildear con npm
-* Instalar el plugin NodeJS
-   1. Ir a **[Global Tool Configuration](http://ec2-54-91-16-120.compute-1.amazonaws.com:8080/manage/configureTools/) > NodeJs** y agregar una nueva configuracion, dejar todo por defecto, solo hay que ponerle un nombre.
-* Instalar el plugin [Pipeline NPM Integration](https://plugins.jenkins.io/pipeline-npm)
-* Hay que agregar en **Managed Files** el contenido del archivo .npmrc, para usar como **npmrcConfig* 
+ 
