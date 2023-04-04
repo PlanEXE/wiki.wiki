@@ -17,7 +17,7 @@
    2. Como password pongo el token creado en github
    3. El ID es el nombre de la variable que va a usar Jenkins
 * Crear un nuevo Job del tipo Free. style Project
-   1 En **Source Code Management* elegir **Git**
+   1. En **Source Code Management* elegir **Git**
       1. En **Repository URL** va la url del repo (la que aparece en el browser)
       2. En Credentials eligo el token que generamos 
    2. En **Branches to build** Seleccionar el branch
